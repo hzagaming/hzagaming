@@ -19,10 +19,8 @@ Shanghai Mirako Technologies, Full Stack Developer
 Project: Paper2gal, Idle abyss princesses, Scaling Law  
 Currently self-learning: Brain-Computer Interface, Machine Learning
 
-# GitHub Achievements
-
 <p align="center">
-  <img src="https://gitshine.com/trophy?username=hzagaming&theme=onedark&row=1&column=6&no-frame=true" alt="GitHub Profile Trophies" />
+  <img src="https://gitshine.com/trophy?username=hzagaming&theme=onedark&rank=SSS&row=1&column=1&no-frame=true" alt="GitShine SSS-ranked trophies (when earned)" />
 </p>
 
 # Tech Stack
