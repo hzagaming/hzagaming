@@ -13,15 +13,19 @@
 
 
 ---
-### Founder of Hanazar Software & Hanazar Games
+<p>
+  <strong>Founder · Hanazar Software &amp; Hanazar Games</strong><br>
+  <sub><strong>Projects:</strong> Maze Identity · Netease GameSkin Publish Service · Longyou Minecraft City V1.5</sub>
+</p>
 
-<sub><strong>Projects:</strong> Maze Identity · Netease GameSkin Publish Service · Longyou Minecraft City V1.5</sub>
+<p>
+  <strong>Full Stack Developer · Shanghai Mirako Technologies</strong><br>
+  <sub><strong>Projects:</strong> Paper2gal · Idle abyss princesses · Scaling Law</sub>
+</p>
 
-### Shanghai Mirako Technologies · Full Stack Developer
-
-<sub><strong>Projects:</strong> Paper2gal · Idle abyss princesses · Scaling Law</sub>
-
-**Currently self-learning:** Brain-Computer Interface · Machine Learning
+<p>
+  <strong>Currently self-learning:</strong> Brain-Computer Interface · Machine Learning
+</p>
 
 <p align="center">
   <img src="https://gitshine.com/trophy?username=hzagaming&theme=onedark&rank=SSS&row=1&column=1&no-frame=true" alt="GitShine SSS-ranked trophies (when earned)" />
