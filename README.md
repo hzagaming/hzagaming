@@ -16,6 +16,16 @@
 Founder of Hanazar Software & Hanazar Games
 Shanghai Mirako Technologies, Full Stack Developer
 
+# GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=hzagaming&theme=onedark&row=1&column=6&no-frame=true" alt="GitHub Profile Trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hzagaming&show_icons=true&theme=transparent&rank_icon=percentile" alt="GitHub Stats" />
+</p>
+
 # Tech Stack
 
 
