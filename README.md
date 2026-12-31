@@ -3,7 +3,10 @@
 
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=hzagaming&label=Profile%20views&color=blue&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=hzagaming&label=Profile%20views&color=blue&style=flat" alt="Profile views" />
+  <a href="https://gitranks.com/profile/hzagaming">
+    <img src="https://gitranks.com/badge/user/hzagaming/rank.svg?by=contributions" alt="GitRanks contribution rank" />
+  </a>
 </p>
 
 
@@ -11,7 +14,6 @@
 
 ---
 Founder of Hanazar Software & Hanazar Games
-</p>
 Shanghai Mirako Technologies, Full Stack Developer
 
 # Tech Stack
@@ -38,7 +40,6 @@ Shanghai Mirako Technologies, Full Stack Developer
 </a>
 </p>
 
-</p>
 Anything contact：senkawa@tutamail.com
 
 ---
