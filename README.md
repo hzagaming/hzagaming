@@ -12,6 +12,10 @@
 
 
 
+<p align="center">
+  <img src="https://gitshine.com/trophy?username=hzagaming&theme=onedark&rank=SSS&row=1&column=1&no-frame=true" alt="GitShine SSS-ranked trophies (when earned)" />
+</p>
+
 ---
 <p>
   <strong>Founder · Hanazar Software &amp; Hanazar Games</strong><br>
@@ -25,10 +29,6 @@
 
 <p>
   <strong>Currently self-learning:</strong> Brain-Computer Interface · Machine Learning
-</p>
-
-<p align="center">
-  <img src="https://gitshine.com/trophy?username=hzagaming&theme=onedark&rank=SSS&row=1&column=1&no-frame=true" alt="GitShine SSS-ranked trophies (when earned)" />
 </p>
 
 # Tech Stack
@@ -55,7 +55,7 @@
 </a>
 </p>
 
-Anything contact：senkawa@tutamail.com
+Anything contact：zlc.sg@proton.me
 
 ---
 
