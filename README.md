@@ -14,7 +14,9 @@
 
 ---
 Founder of Hanazar Software & Hanazar Games  
+Project: Maze Identity, Netease GameSkin Publish Service, Longyou Minecraft City V1.5  
 Shanghai Mirako Technologies, Full Stack Developer  
+Project: Paper2gal, Idle abyss princesses, Scaling Law  
 Currently self-learning: Brain-Computer Interface, Machine Learning
 
 # GitHub Achievements
