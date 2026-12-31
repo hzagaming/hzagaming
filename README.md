@@ -19,7 +19,7 @@ Shanghai Mirako Technologies, Full Stack Developer
 # GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hzagaming&theme=onedark&row=1&column=6&no-frame=true" alt="GitHub Profile Trophies" />
+  <img src="https://gitshine.com/trophy?username=hzagaming&theme=onedark&row=1&column=6&no-frame=true" alt="GitHub Profile Trophies" />
 </p>
 
 <p align="center">
