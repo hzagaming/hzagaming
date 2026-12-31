@@ -13,8 +13,9 @@
 
 
 ---
-Founder of Hanazar Software & Hanazar Games
-Shanghai Mirako Technologies, Full Stack Developer
+Founder of Hanazar Software & Hanazar Games  
+Shanghai Mirako Technologies, Full Stack Developer  
+Currently self-learning: Brain-Computer Interface, Machine Learning
 
 # GitHub Achievements
 
