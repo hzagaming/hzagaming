@@ -25,10 +25,6 @@ Currently self-learning: Brain-Computer Interface, Machine Learning
   <img src="https://gitshine.com/trophy?username=hzagaming&theme=onedark&row=1&column=6&no-frame=true" alt="GitHub Profile Trophies" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hzagaming&theme=github_dark" alt="GitHub Stats" />
-</p>
-
 # Tech Stack
 
 
