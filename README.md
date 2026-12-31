@@ -24,7 +24,7 @@ Currently self-learning: Brain-Computer Interface, Machine Learning
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hzagaming&show_icons=true&theme=transparent&rank_icon=percentile" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hzagaming&theme=github_dark" alt="GitHub Stats" />
 </p>
 
 # Tech Stack
